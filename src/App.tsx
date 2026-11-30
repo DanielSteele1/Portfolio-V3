@@ -166,7 +166,6 @@ function App() {
           <Route path="/Links" element={<Links />} />
         </Routes>
 
-        <Footer />
         <Analytics />
       </BrowserRouter>
       </MantineProvider>

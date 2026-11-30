@@ -19,6 +19,7 @@ import './React-Bits/Accordion.css';
 import ProjectsWidget from './section-projects';
 import SkillsMarquee from './SkillsMarquee';
 import { GoPerson } from 'react-icons/go';
+import Footer from './Footer';
 
 type Props = {
     handleDownloadAndView: (event: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>) => void;
@@ -231,7 +232,11 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
 
                 </div>
 
+
             </div>
+
+            <Footer />
+
 
             </div>
 
