@@ -227,19 +227,13 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
                         <Link className='carousel-button' to="/Blog">
                             View My Blog <FaArrowRightLong />
                         </Link>
-
                     </div>
-
                 </div>
-
-
             </div>
 
             <Footer />
 
-
             </div>
-
             </div>
         </motion.div>
     )

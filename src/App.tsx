@@ -1,7 +1,6 @@
 
 import Navigation from './Navigation';
 import Dashboard from './Dashboard';
-import Footer from './Footer';
 import BlogPost, { BlogsArray } from './BlogPost';
 
 import NotFound from './NotFound';
