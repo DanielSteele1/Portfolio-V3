@@ -75,9 +75,8 @@
       }
     ],
     "link": "https://job-board-murex-eight.vercel.app/",
-    "github": "https://github.com/DanielSteele1/JobBoard/tree/main/",
-    "stars": 3
-  },
+    "github": "https://github.com/DanielSteele1/JobBoard/tree/main/"
+    },
   {
     "title": "Orbit - Productivity Tracker",
     "date": "2025-06-31",
@@ -106,8 +105,8 @@
       }
     ],
     "link": "https://trello-style-kanban-board-applicati-orcin.vercel.app",
-    "github": "https://github.com/DanielSteele1/Trello-Clone",
-    "stars": 5
+    "github": "https://github.com/DanielSteele1/Trello-Clone"
+
   },
   {
     "title": "Audio Stats - Spotify Dashboard",
@@ -145,9 +144,8 @@
       }
     ],
     "link": "https://reddit-statistics-app.vercel.app/login",
-    "github": "https://github.com/DanielSteele1/Spotify-Statistics-Dashboard",
-    "stars": 3
-  },
+    "github": "https://github.com/DanielSteele1/Spotify-Statistics-Dashboard"
+    },
   {
     "title": "FocusDev",
     "date": "2025-03-01",
@@ -180,9 +178,8 @@
     ],
     "src": "FocusDev.png",
     "link": "https://focusdev.vercel.app",
-    "github": "https://github.com/DanielSteele1/FocusDev",
-    "stars": 5
-  },
+    "github": "https://github.com/DanielSteele1/FocusDev"
+    },
   {
     "title": "SkyCompass",
     "date": "2024-06-01",
@@ -215,8 +212,8 @@
       }
     ],
     "link": "",
-    "github": "https://github.com/DanielSteele1/SkyCompass",
-    "stars": 3
+    "github": "https://github.com/DanielSteele1/SkyCompass"
+
   },
   {
     "title": "EarthSim",
@@ -238,7 +235,6 @@
       }
     ],
     "link": "https://github.com/DanielSteele1/EarthSim",
-    "github": "https://github.com/DanielSteele1/EarthSim",
-    "stars": 3
-  }
+    "github": "https://github.com/DanielSteele1/EarthSim"
+    }
 ]

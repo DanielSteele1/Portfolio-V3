@@ -1,8 +1,8 @@
 import { TypeAnimation } from 'react-type-animation';
-import { LuGithub } from "react-icons/lu";
+import { LuGithub, LuGraduationCap } from "react-icons/lu";
 import { MdEmail } from 'react-icons/md';
 import { HiDownload } from "react-icons/hi";
-import { FaGithub, FaLinkedin } from "react-icons/fa6";
+import { FaBlogger, FaGithub, FaLinkedin } from "react-icons/fa6";
 
 import './react-github-calendar.css';
 import './React-Bits/GradientText';
@@ -13,8 +13,12 @@ import { IoMdPin } from 'react-icons/io';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { Button } from '@mantine/core';
+import { FaArrowRightLong } from 'react-icons/fa6';
 import FoldText from './React-Bits/FoldText';
 import './React-Bits/Accordion.css';
+import ProjectsWidget from './section-projects';
+import SkillsMarquee from './SkillsMarquee';
+import { GoPerson } from 'react-icons/go';
 
 type Props = {
     handleDownloadAndView: (event: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>) => void;
@@ -145,8 +149,91 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
                                 </a>
                             </div>
                         </div>
+
                     </div>
                 </div>
+
+
+                <div className='dashboard-sections'>
+
+                <div className='section-projects'>
+
+                    <ProjectsWidget />
+
+                </div>
+
+                <div className='section-about'>
+
+                    <div className='carousel-title'>
+
+                        <span className='carousel-heading'> <GoPerson /> About Me</span>
+                        <span className='carousel-sub-heading'>
+                            Computer Science graduate and frontend developer based in Devon, UK.
+                        </span>
+
+                        <SkillsMarquee />
+
+                        <div className='section-abt-mid'> 
+
+                        <div className="socials-top">
+                            <img src="/Daniel_Steele.jpg" alt="Daniel Steele" />
+                        </div>
+                              
+                        <div className="project-c-description">
+                            My work centres on clear interfaces, thoughtful interactions, and reliable functionality.
+                            I’m currently building independent projects and volunteering as a web application developer
+                            with FeedUsUp CIC.
+
+                            <Link className='carousel-button' to="/About">
+                            Read About Me <FaArrowRightLong />
+                            </Link>
+
+                        </div>
+
+                        </div>
+
+                       
+
+                    </div>
+                </div>
+
+                <div className='section-bottom'> 
+                <div className='section-experience'>
+
+                    <div className='carousel-title'>
+                        <span className='carousel-heading'> <LuGraduationCap /> Experience</span>
+                        <span className='carousel-sub-heading'>
+                            A list of my current and past professional experiences, 
+                            including my education and current volunteering.
+                        </span>
+
+                        <Link className='carousel-button' to="/Experience">
+                            View Experience <FaArrowRightLong />
+                        </Link>
+                    </div>
+                </div>
+
+                <div className='section-blog'>
+
+                    <div className='carousel-title'>
+                        <div className='carousel-heading'>
+                          <FaBlogger />  My  Blog
+                        </div>
+                        <div className='carousel-sub-heading'>
+                            My Blog. Sometimes i'll make a write up on my personal projects, detailing what i've learnt. I may also write about other subjects about computer science as a whole.
+                        </div>
+                        
+                        <Link className='carousel-button' to="/Blog">
+                            View My Blog <FaArrowRightLong />
+                        </Link>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            </div>
 
             </div>
         </motion.div>

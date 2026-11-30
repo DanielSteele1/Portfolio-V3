@@ -4,7 +4,6 @@ import "/node_modules/flag-icons/css/flag-icons.min.css";
 import Breadcrumbs from "./Breadcrumbs";
 import { Link } from "react-router-dom";
 import { FaCity, FaBookOpen, FaCode } from "react-icons/fa6";
-import SkillsMarquee from "./SkillsMarquee";
 import Statistics from "./Stats";
 import { TooltipFloating } from "@mantine/core";
 import GithubGraph from "./GithubGraph";
@@ -26,10 +25,6 @@ function AboutMe() {
             </div>
 
             <div className="section-heading"> About <div id="highlight-name"> {`{ Me }`} </div> </div>
-
-            <div className="skill-marquee">
-                <SkillsMarquee />
-            </div>
 
             <div className="About-container">
 

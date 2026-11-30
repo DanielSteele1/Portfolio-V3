@@ -12,7 +12,6 @@ export interface ProjectCardProps {
     link: string;
     date: string;
     github: string;
-    stars: number;
  }
 
 interface TagsProps {
