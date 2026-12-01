@@ -81,7 +81,7 @@
     "title": "Orbit - Productivity Tracker",
     "date": "2025-06-31",
     "description": "A Notes/productivity application, a blend of Trello and Google Keep. Features include the abillity to add/delete boards, and drag & drop to re-order tasks. Users can switch between two layouts. Uses React-router for multi-board support, localStorage for persistance & react-toast for user feedback on operations.",
-    "src": "Orbit_Kanban_App.png",
+    "src": "Orbit.png",
     "tags": [
       {
         "icon": "SiTypescript",

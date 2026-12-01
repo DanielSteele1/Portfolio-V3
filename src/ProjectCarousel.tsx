@@ -3,9 +3,7 @@ import { ProjectCardProps } from "./ProjectCard";
 
 
 interface CarouselProps {
-
     project: ProjectCardProps;
-    
 }
 
 function ProjectCarousel ({project}:CarouselProps) {
