@@ -27,9 +27,9 @@ function ProjectsWidget() {
 
             <Carousel 
             withIndicators 
-            height={600}
+            height={650}
             slideGap={{ base: 0, sm: 'lg' }}
-            slideSize={{ base: '100%', sm: '65%', md: '45%' }}
+            slideSize={{ base: '100%', sm: '100%', md: '100%', xl: '45%' }}
             classNames={{
                 root: 'projects-widget-carousel',
                 control: 'projects-widget-carousel-control',
@@ -40,7 +40,6 @@ function ProjectsWidget() {
             plugins={[autoplay.current]}
             onMouseEnter={autoplay.current.stop}
             onMouseLeave={() => autoplay.current.play() }
-
             > 
 
             {projectsData.map((project) => (

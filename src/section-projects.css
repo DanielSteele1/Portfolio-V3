@@ -6,6 +6,12 @@
   width: 100%;
 }
 
+.projects-widget .project-carousel {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+}
+
 .projects-widget-carousel .project-slide {
   height: 100%;
   padding: 10px;
@@ -45,9 +51,8 @@
 }
 
 .projects-widget .tag {
-  margin: 10px 0 0;
+  margin: 10px;
   padding: 6px 10px;
-  border-radius: 999px;
   font-size: 0.8rem;
 }
 
@@ -102,7 +107,7 @@
   }
 
   .projects-widget-carousel {
-    --carousel-height: 480px !important;
+    --carousel-height: 600px !important;
   }
 
   .projects-widget-carousel .project-slide {

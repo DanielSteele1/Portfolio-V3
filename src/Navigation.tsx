@@ -115,7 +115,7 @@ function Navigation({ isThemeOn, handleThemeButton }: props) {
                     </button>
 
                     <div className="nav-hamburger">
-                        <Hamburger toggled={isOpen} toggle={setOpen} />
+                        <Hamburger toggled={isOpen} toggle={setOpen} size={32} />
                     </div>
 
                 </div>

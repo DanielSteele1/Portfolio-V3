@@ -16,7 +16,6 @@ function ProjectCarousel ({project}:CarouselProps) {
                 <img src={project.src} className="project-c-img" />
 
                 <div className="project-c-info">
-
                 <div className="project-c-name">
                          {project.title}
                 </div>
