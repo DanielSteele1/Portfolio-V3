@@ -10,7 +10,7 @@ import './section-projects.css';
 import ProjectCarousel from './ProjectCarousel';
 import { FaArrowRightLong } from 'react-icons/fa6';
 import { Link } from 'react-router';
-import { SiNounproject } from "react-icons/si";
+import { FaFolder } from 'react-icons/fa';
 
 function ProjectsWidget() {
 
@@ -19,10 +19,16 @@ function ProjectsWidget() {
     return(
         <section className="projects-widget">
 
-            <div className='carousel-title'>      
-             <span className='carousel-heading'> <SiNounproject /> Personal Projects </span>
+            <div className='carousel-title'>   
+            <div> 
+
+             <span className='carousel-heading'> <FaFolder /> Personal Projects </span>
              <span className='carousel-sub-heading'> My list of deployed apps i've worked on over the last few years. </span> 
+            
+             </div>   
+
              <Link className="carousel-button" to="./Projects"> View All Projects <FaArrowRightLong /> </Link>
+
             </div>
 
             <Carousel 

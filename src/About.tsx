@@ -106,8 +106,7 @@ function AboutMe() {
                         <span className="About-para-title"> What am i up to right now? </span>
 
                         <span className="About-paragraph-text">
-                            Right now, i'm making my own projects in order to constantly iterate on my skills to become more skilled as a developer.
-                            I'm also working on a few projects, namely a Spotify Statistics app using thier API, and also a <span id="highlight-name">Jobs Portal Tracker</span>, using Supabase as a serverless backend/database.
+                            Right now, i'm making my own projects in order to constantly iterate on my skills to become more skilled as a developer. I've recently completed a Jobs tracking App, and im currently working on a Collaborative Whiteboard App.
                         </span>
 
                         <span className="About-paragraph-text">

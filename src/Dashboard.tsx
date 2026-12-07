@@ -166,15 +166,21 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
                 <div className='section-about'>
 
                     <div className='carousel-title'>
+                        <div>
+                            <span className='carousel-heading'> <GoPerson /> About Me</span>
+                            <span className='carousel-sub-heading'>
+                                Computer Science graduate and frontend developer based in Devon, UK.
+                            </span>
+                        </div>
 
-                        <span className='carousel-heading'> <GoPerson /> About Me</span>
-                        <span className='carousel-sub-heading'>
-                            Computer Science graduate and frontend developer based in Devon, UK.
-                        </span>
+                        <Link className='carousel-button' to="/About">
+                            Read About Me <FaArrowRightLong />
+                        </Link>
+                    </div>
 
-                        <SkillsMarquee />
+                    <SkillsMarquee />
 
-                        <div className='section-abt-mid'> 
+                    <div className='section-abt-mid'> 
 
                         <div className="socials-top">
                             <img src="/Daniel_Steele.jpg" alt="Daniel Steele" />
@@ -184,17 +190,7 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
                             My work centres on clear interfaces, thoughtful interactions, and reliable functionality.
                             I’m currently building independent projects and volunteering as a web application developer
                             with FeedUsUp CIC.
-
-                            <Link className='carousel-button' to="/About">
-                            Read About Me <FaArrowRightLong />
-                            </Link>
-
                         </div>
-
-                        </div>
-
-                       
-
                     </div>
                 </div>
 
@@ -202,11 +198,13 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
                 <div className='section-experience'>
 
                     <div className='carousel-title'>
-                        <span className='carousel-heading'> <LuGraduationCap /> Experience</span>
-                        <span className='carousel-sub-heading'>
-                            A list of my current and past professional experiences, 
-                            including my education and current volunteering.
-                        </span>
+                        <div>
+                            <span className='carousel-heading'> <LuGraduationCap /> Experience</span>
+                            <span className='carousel-sub-heading'>
+                                A list of my current and past professional experiences,
+                                including my education and current volunteering.
+                            </span>
+                        </div>
 
                         <Link className='carousel-button' to="/Experience">
                             View Experience <FaArrowRightLong />
@@ -217,13 +215,15 @@ const Dashboard = ({ handleDownloadAndView }: Props) => {
                 <div className='section-blog'>
 
                     <div className='carousel-title'>
-                        <div className='carousel-heading'>
-                          <FaBlogger />  My  Blog
+                        <div>
+                            <div className='carousel-heading'>
+                                <FaBlogger /> My Blog
+                            </div>
+                            <div className='carousel-sub-heading'>
+                                Sometimes I'll write about my personal projects, what I've learned, and other topics in computer science.
+                            </div>
                         </div>
-                        <div className='carousel-sub-heading'>
-                            My Blog. Sometimes i'll make a write up on my personal projects, detailing what i've learnt. I may also write about other subjects about computer science as a whole.
-                        </div>
-                        
+
                         <Link className='carousel-button' to="/Blog">
                             View My Blog <FaArrowRightLong />
                         </Link>

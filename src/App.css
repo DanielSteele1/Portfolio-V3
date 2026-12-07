@@ -826,7 +826,7 @@ body {
   height: 65px;
   align-items: center;
   justify-content: space-between;
-  width: 60%;
+  width: 75%;
   padding: 15px;
   border-radius: 20px;
   background-color: var(--background-secondary);
@@ -959,11 +959,11 @@ body {
   width: 100%;
   justify-content: center;
   align-items: center;
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   font-weight: 450;
   flex-direction: row;
   padding: 10px;
-  background: var(--main-gradient);
+  background: var(--text-color);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1204,7 +1204,6 @@ body {
   align-items: center;
   margin: 0 auto;
   border-radius: 12px;
-
 }
 
 .About-status {
@@ -1238,10 +1237,9 @@ body {
 .About-para-container {
   display: flex;
   text-align: center;
-  padding: 10px;
   align-items: center;
   justify-items: center;
-  white-space: nowrap;
+  white-space: wrap;
 }
 
 .About-paragraph {
@@ -1253,7 +1251,7 @@ body {
   text-align: left;
   align-items: center;
   height: fit-content;
-  padding-bottom: 15px;
+  padding-bottom: 10px;
 }
 
 .About-container {
@@ -1829,15 +1827,15 @@ body {
   display: flex;
   flex-direction: column;
   width: 100%;
-  min-height: 200px;
-  padding-top: 50px;
-  padding-bottom: 50px;;
+  min-height: 100px;
+  padding-top: 30px;
+  padding-bottom: 30px;
   height: fit-content;
   align-items: center;
   justify-content: center;
   text-align: center;
   white-space: wrap;
-  font-size: 2.6rem;
+  font-size: 2.3rem;
   font-weight: 350;
   color: var(--text-color);
 }
@@ -1854,7 +1852,7 @@ body {
 
 .About-paragraph-text {
   color: var(--text-color);
-  font-size: 1.3rem;
+  font-size: 1.2rem;
   width: 100%;
   text-wrap: inherit;
   justify-content: center;
@@ -1917,8 +1915,7 @@ body {
 .about-image img {
   display: block;
   width: 100%;
-  height: auto;
-  aspect-ratio: 2947 / 818;
+  height: 250px;
   object-fit: cover;
   border-radius: 12px;
 }
@@ -2358,11 +2355,9 @@ svg {
 .stats {
   display: flex;
   flex-direction: column;
-  width: 80%;
+  width: 70%;
   height: fit-content;
   margin: 0 auto;
-  margin-top: 15px;
-  margin-bottom: 15px;
 }
 
 .stats-grid {
@@ -2677,8 +2672,41 @@ flex-wrap: wrap;
 
 .carousel-title{
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
   margin: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+.section-experience .carousel-title,
+.section-blog .carousel-title {
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 10px;
+}
+
+.section-experience .carousel-title > a,
+.section-blog .carousel-title > a{
+  
+  align-items: center;
+  width: fit-content;
+  height: 45px;
+  margin-top: 10px;
+}
+
+.carousel-title > div{
+
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.carousel-title a {
+  height: 45px;
+  width: fit-content;
+  min-width: 200px;
+  align-items: center;
+  justify-content: center;
 }
 
 .section-abt-mid{
@@ -2709,18 +2737,18 @@ color: #9e57fa;
 .carousel-button{
   display:flex;
   width: fit-content;
+  height: 45px;
   align-items: center;
   justify-content: flex-start;
   font-size: 1.0rem;
   background-color: var(--button-gradient);
   color: white;
   border-radius: 12px;
-  padding-left: 10px;
-  margin-top: 10px;
+  padding: 10px;
 }
 
 .carousel-button svg{
-  margin: 10px;
+  margin-left: 10px;
 }
 
 .projects-widget-carousel-control{
@@ -2733,8 +2761,6 @@ color: #9e57fa;
   gap: 20px;
 }
 
-
-/* Responsive styles */
 @media (min-width: 750px) and (max-width: 1200px) {
   .dashboard {
     display: flex;
@@ -3924,7 +3950,7 @@ color: #9e57fa;
   .about-image,
   .about-footer {
     width: 100%;
-    height: 150px;
+    height: auto;
   }
 
   .about .about-image {
@@ -4251,6 +4277,20 @@ color: #9e57fa;
   width: auto;
   background-image: cover;
   border-radius: 200px;
+}
+
+.section-about > .carousel-title,
+.section-projects > .projects-widget > .carousel-title{
+flex-direction: column;
+align-items: flex-start;
+}
+
+.carousel-title > a {
+  height: fit-content;
+  margin-top: 10px;
+  height: fit-content;
+  width: fit-content;
+  font-size: 0.9rem;
 }
 
 }

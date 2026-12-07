@@ -12,12 +12,12 @@ const Statistics = () => {
                 </div>
 
                 <Link  className="stat" to="/Projects">
-                    <div className="stat-number">06 </div>
+                    <div className="stat-number">07</div>
                     Projects
                 </Link>
 
                 <Link className="stat" to="/Blog">
-                    <div className="stat-number">03 </div>
+                    <div className="stat-number">03</div>
                     Blogposts
                 </Link>
             </div>
